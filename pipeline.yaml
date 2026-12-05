@@ -1,0 +1,50 @@
+scenario:
+  name: Black Friday Spike
+  durationSeconds: 60
+  targetSlaPercent: 98
+  maxBudgetPerMin: 450
+nodes:
+  - id: source-535
+    type: source
+    label: SOURCE 535
+    x: -60
+    'y': 52
+    capacity: 20
+  - id: cache-183
+    type: cache
+    label: CACHE 183
+    x: -63
+    'y': 257
+    capacity: 12
+    hitRate: 0.65
+  - id: worker-095
+    type: worker
+    label: WORKER 095
+    x: 218
+    'y': 255
+    capacity: 10
+  - id: dlq-439
+    type: dlq
+    label: DLQ 439
+    x: 526
+    'y': 258
+    capacity: 20
+  - id: sink-944
+    type: sink
+    label: SINK 944
+    x: 532
+    'y': 50
+    capacity: 15
+edges:
+  - id: xy-edge__source-535-cache-183
+    source: source-535
+    target: cache-183
+  - id: xy-edge__cache-183-worker-095
+    source: cache-183
+    target: worker-095
+  - id: xy-edge__worker-095-sink-944
+    source: worker-095
+    target: sink-944
+  - id: xy-edge__sink-944-dlq-439
+    source: sink-944
+    target: dlq-439

@@ -1,0 +1,32 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Frontend (Production)",
+      "type": "shell",
+      "command": "npm run build",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$tsc"]
+    },
+    {
+      "label": "Start Bridge",
+      "type": "shell",
+      "command": "npm start",
+      "options": { "cwd": "${workspaceFolder}/bridge" },
+      "isBackground": true
+    },
+    {
+      "label": "Start Frontend Dev",
+      "type": "shell",
+      "command": "npm run dev",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "isBackground": true
+    },
+    {
+      "label": "Run Full Stack (Bridge + Frontend)",
+      "dependsOn": ["Start Bridge", "Start Frontend Dev"],
+      "problemMatcher": []
+    }
+  ]
+}

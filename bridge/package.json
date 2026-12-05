@@ -1,0 +1,14 @@
+{
+  "name": "pipeline-tycoon-bridge",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cloudwatch": "^3.1184.0",
+    "chokidar": "^4.0.0",
+    "js-yaml": "^4.1.0",
+    "ws": "^8.18.0"
+  }
+}

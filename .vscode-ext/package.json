@@ -1,0 +1,17 @@
+{
+  "name": "yamlforge-hud",
+  "displayName": "YAMLForge Live HUD",
+  "version": "0.1.0",
+  "engines": { "vscode": "^1.85.0" },
+  "activationEvents": ["onStartupFinished"],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "yamlforge.openDashboard", "title": "YAMLForge: Open Live Dashboard" },
+      { "command": "yamlforge.restartNode", "title": "YAMLForge: Restart Node" }
+    ]
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
