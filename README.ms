@@ -11,9 +11,20 @@
 
 > **YAMLFoundry** turns static infrastructure-as-code (`pipeline.yaml`) into a live, physical 3D factory. Edit node capacities, cache hit rates, or autoscaling rules in VS Code and watch request crates, HPA cold-start replicas, thermal bottlenecks, and HTTP 503 overflow drops react in real time—or plug the included `unity-sdk` into any external Unity 6 game as a zero-recompile live-balancing and QA stress-testing console.
 
-| React Flow Command Center & Topology | Unity 6 3D Factory Stage & Telemetry HUD |
-| :---: | :---: |
-| ![YAMLFoundry React Command Center](./Images/Screenshot%20%28528%29.png) | ![YAMLFoundry Unity 6 3D Stage](./Images/Screenshot%202026-12-07%20100645.png) |
+<table>
+  <tr>
+    <th align="center">React Flow Command Center & Topology</th>
+    <th align="center">Unity 6 3D Factory Stage & Telemetry HUD</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/BlazerX998/YAMLFountry/blob/main/Images/Screenshot%20(528).png?raw=true" alt="YAMLFoundry React Command Center" width="100%" />
+    </td>
+    <td align="center">
+      <img src="https://github.com/BlazerX998/YAMLFountry/blob/main/Images/Screenshot%202026-12-07%20100645.png?raw=true" alt="YAMLFoundry Unity 6 3D Stage" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -142,12 +153,15 @@ Any external Unity 6 game can use YAMLFoundry as an external **live-balancing an
 
 | Control / Input | Action |
 | :--- | :--- |
-| **`Right-Click + Drag` / `Scroll`** | Orbit and zoom camera around the factory pivot |
-| **`[1]` / `[2]` / `[R]`** | Switch between **Isometric**, **Top-Down Blueprint**, and **Reset** camera views |
-| **`Left-Click` any 3D Machine** | Highlights the node and opens the **3D Node Inspector** (`Restart`, `+10 Spike`, `Trip Circuit Breaker`) |
-| **`[B]` / `+25 Burst`** | Injects a 25-crate traffic spike into the live pipeline |
+| **`Right-Click + Drag` / `Scroll`** | Orbit and zoom camera around the auto-centered factory pivot |
+| **`WASD` / `Arrow Keys`** | Pan camera across the cyber-deck platform |
+| **`[1]` / `[2]` / `[R]`** | Switch between **Isometric**, **Top-Down Blueprint**, and **Centered Reset** camera views |
+| **`[Space]`** | Pause or resume live 3D simulation playback |
+| **`Left-Click` any 3D Machine** | Highlights the machine with a selection ring and opens the **Node Inspector** (`Restart`, `+10 Spike`, `Trip Circuit Breaker`) |
+| **`[B]` / `+25 Traffic Burst`** | Injects a 25-crate traffic spike into the live pipeline |
 | **`[F]` / `Flush Cache`** | Clears cache hit rate to force downstream compute backpressure |
-| **`[T]` / `Trace`** | Dispatches a golden OpenTelemetry-traced crate across the topology |
+| **`[T]` / `Trace Crate`** | Dispatches a golden OpenTelemetry-traced crate across the topology |
+| **`[H]` / `Hide/Show Key`** | Toggles the bottom-right 3D visual color legend |
 
 ---
 
