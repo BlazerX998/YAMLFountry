@@ -11,8 +11,9 @@
 
 > **YAMLFoundry** turns static infrastructure-as-code (`pipeline.yaml`) into a live, physical 3D factory. Edit node capacities, cache hit rates, or autoscaling rules in VS Code and watch request crates, HPA cold-start replicas, thermal bottlenecks, and HTTP 503 overflow drops react in real time—or plug the included `unity-sdk` into any external Unity 6 game as a zero-recompile live-balancing and QA stress-testing console.
 
-<!-- Replace with your split-screen recording GIF before sharing -->
-![YAMLFoundry Live Demo](./docs/demo.gif)
+| React Flow Command Center & Topology | Unity 6 3D Factory Stage & Telemetry HUD |
+| :---: | :---: |
+| ![YAMLFoundry React Command Center](./Images/Screenshot%20%28528%29.png) | ![YAMLFoundry Unity 6 3D Stage](./Images/Screenshot%202026-12-07%20100645.png) |
 
 ---
 
@@ -68,6 +69,7 @@ yamlfoundry/
 ├── unity-sdk/               # Drop-in C# SDK (YamlFoundryGameBridge.cs) for external Unity 6 games
 ├── .vscode-ext/             # Custom VS Code extension for live SLA status bar & node CodeLens
 ├── infra/                   # Reference & generated Terraform blueprints (main.tf, variables.tf, outputs.tf)
+├── Images/                  # Project UI & Unity 3D screenshots
 ├── pipeline.yaml            # Declarative single-source-of-truth topology & scenario config
 └── LICENSE                  # Apache License 2.0
 ```
