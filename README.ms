@@ -11,20 +11,9 @@
 
 > **YAMLFoundry** turns static infrastructure-as-code (`pipeline.yaml`) into a live, physical 3D factory. Edit node capacities, cache hit rates, or autoscaling rules in VS Code and watch request crates, HPA cold-start replicas, thermal bottlenecks, and HTTP 503 overflow drops react in real time—or plug the included `unity-sdk` into any external Unity 6 game as a zero-recompile live-balancing and QA stress-testing console.
 
-<table>
-  <tr>
-    <th align="center">React Flow Command Center & Topology</th>
-    <th align="center">Unity 6 3D Factory Stage & Telemetry HUD</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/BlazerX998/YAMLFountry/blob/main/Images/Screenshot%20(528).png?raw=true" alt="YAMLFoundry React Command Center" width="100%" />
-    </td>
-    <td align="center">
-      <img src="https://github.com/BlazerX998/YAMLFountry/blob/main/Images/Screenshot%202026-12-07%20100645.png?raw=true" alt="YAMLFoundry Unity 6 3D Stage" width="100%" />
-    </td>
-  </tr>
-</table>
+| React Flow Command Center & Topology | Unity 6 3D Factory Stage & Telemetry HUD |
+| :---: | :---: |
+| ![YAMLFoundry React Command Center](./Images/react-dashboard.png) | ![YAMLFoundry Unity 6 3D Stage](./Images/unity-stage.png) |
 
 ---
 
@@ -48,9 +37,9 @@
 ┌─────────────────────────────┐         ┌──────────────────────────────────────┐
 │  Unity 6 3D Stage OR External│         │   AWS & Terraform Extension (Opt-In) │
 │  Unity Game (unity-sdk)     │         │  • CloudWatch Metric Poller          │
-│  • Procedural Cyber-Deck    │         │  • SNS / Alarm Chaos Webhook         │
-│  • Pooled Crate Physics     │         │  • One-Click Terraform Generator     │
-│  • ProfilerRecorder & HUD   │         │  • LocalStack Ready (Zero Cloud Bill)│
+│  • Auto-Centered Cyber-Deck │         │  • SNS / Alarm Chaos Webhook         │
+│  • Left Telemetry/Chaos HUD │         │  • One-Click Terraform Generator     │
+│  • Pooled Crate Physics     │         │  • LocalStack Ready (Zero Cloud Bill)│
 └─────────────────────────────┘         └──────────────────────────────────────┘
 ```
 
@@ -61,6 +50,7 @@
 - **Zero-Recompile Live GitOps Sync:** Saving `pipeline.yaml` (or switching Git branches) in VS Code immediately reshapes 3D machines, conveyor edges, and capacity limits across both React and Unity without restarting or recompiling.
 - **Queuing Theory & HPA Cold-Start Lag:** Request crates flow from ingress (`API Gateway`) through short-circuiting caches (`Redis Cache`) into compute workers (`Build Runner`). Crossing 80% load triggers Horizontal Pod Autoscaling, spawning wireframe replicas with a realistic **5-second cold-start delay**.
 - **Backpressure, DLQs & Physical 503 Drops:** Under traffic spikes (`DDoS`, `Cache Flush`, `Zone Outage`, or `Memory Leak`), saturated machines glow crimson, divert overflow into a **Dead Letter Queue (DLQ)**, and physically eject rejected crates off the conveyor in red (**HTTP 503**), lowering your live SLA.
+- **Interactive Unity 6 Telemetry & Chaos HUD:** Includes an auto-centered 3D stage camera, a docked left-side control panel with live plain-English state explanations, one-click Chaos triggers, a toggleable 3D visual color legend (`[H]`), and a glowing selection ring with an inline Node Inspector.
 - **End-to-End OpenTelemetry Tracing:** Click **`Trace Crate`** to dispatch a golden crate across the 3D factory while populating a live span-latency waterfall in React.
 - **SRE vs. FinOps Grading Engine:** Every unit of node capacity adds to your simulated cloud spend (`$/min`), challenging you to survive timed missions (`Start Mission` / `Stop`) without breaching `maxBudgetPerMin` or dropping below `targetSlaPercent`.
 - **Custom VS Code Extension (`.vscode-ext`):** Streams live SLA and HTTP 503 metrics straight into the VS Code status bar and provides inline CodeLens buttons to restart individual nodes from the editor.
@@ -76,7 +66,7 @@ yamlfoundry/
 │   ├── awsConnector.js      # Opt-in CloudWatch poller & Terraform exporter
 │   └── .env.example
 ├── frontend/                # React + TypeScript + React Flow Observability Command Center (:5173)
-├── unity/                   # Built-in Unity 6 (URP) 3D factory runtime scripts
+├── unity/                   # Built-in Unity 6 (URP) 3D factory runtime scripts & HUD
 ├── unity-sdk/               # Drop-in C# SDK (YamlFoundryGameBridge.cs) for external Unity 6 games
 ├── .vscode-ext/             # Custom VS Code extension for live SLA status bar & node CodeLens
 ├── infra/                   # Reference & generated Terraform blueprints (main.tf, variables.tf, outputs.tf)
@@ -153,11 +143,12 @@ Any external Unity 6 game can use YAMLFoundry as an external **live-balancing an
 
 | Control / Input | Action |
 | :--- | :--- |
+| **Left-Side Control & Telemetry Dock** | Displays WebSocket bridge status, live crate count, plain-English state hints, Chaos triggers, and the clickable Node list |
 | **`Right-Click + Drag` / `Scroll`** | Orbit and zoom camera around the auto-centered factory pivot |
-| **`WASD` / `Arrow Keys`** | Pan camera across the cyber-deck platform |
+| **`Middle-Click + Drag` / `WASD` / `Arrows`** | Pan camera smoothly across the cyber-deck platform |
 | **`[1]` / `[2]` / `[R]`** | Switch between **Isometric**, **Top-Down Blueprint**, and **Centered Reset** camera views |
-| **`[Space]`** | Pause or resume live 3D simulation playback |
-| **`Left-Click` any 3D Machine** | Highlights the machine with a selection ring and opens the **Node Inspector** (`Restart`, `+10 Spike`, `Trip Circuit Breaker`) |
+| **`0.5x` / `1x` / `2x` & `[Space]`** | Adjust simulation speed or pause/resume live crate movement |
+| **`Left-Click` any 3D Machine (or Node List)** | Snaps a glowing cyan selection ring under the machine and opens the **Node Inspector** (`Restart Node`, `+10 Node Spike`, `Trip Circuit Breaker`) |
 | **`[B]` / `+25 Traffic Burst`** | Injects a 25-crate traffic spike into the live pipeline |
 | **`[F]` / `Flush Cache`** | Clears cache hit rate to force downstream compute backpressure |
 | **`[T]` / `Trace Crate`** | Dispatches a golden OpenTelemetry-traced crate across the topology |
